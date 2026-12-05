@@ -130,6 +130,7 @@ This list covers AI tools across every major stage of game development: full-pip
 - [motion-diffusion-model](https://github.com/GuyTevet/motion-diffusion-model) - Open-source human motion synthesis via diffusion models. `open-source`
 - [Animate Anyone](https://github.com/HumanAIGC/AnimateAnyone) - Character animation from a reference image and a driving video. `open-source`
 - [UniAnimate](https://github.com/ali-vilab/UniAnimate) - Unified human image animation framework. `open-source`
+- [FrameSprite](https://www.framesprite.com/) - AI 2D game sprite animation and transparent sprite sheet generator for Unity, Godot, and Cocos.
 
 ---
 
