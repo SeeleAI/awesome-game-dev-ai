@@ -47,6 +47,7 @@ This list covers AI tools across every major stage of game development: full-pip
 - [NVIDIA ACE](https://www.nvidia.com/en-us/geforce/news/nvidia-ace/) - AI character engine for autonomous NPC behaviors and real-time dialogue.
 - [Convai](https://convai.com) - Conversational AI platform for building interactive game characters.
 - [uAgents](https://github.com/fetchai/uAgents) - Open-source framework for building autonomous AI agents. `open-source`
+- [OpenCode GameDev Studio](https://github.com/M1dwix/opencode-gamedev-studio) - Open-source (MIT) OpenCode setup kit with 58 game-development agents and 38 skills, and MCP guides for Roblox Studio, Unreal, Unity, Godot and GameMaker. `open-source`
 
 ---
 
