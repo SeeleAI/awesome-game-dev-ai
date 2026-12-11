@@ -66,6 +66,7 @@ This list covers AI tools across every major stage of game development: full-pip
 
 *AI tools for game mechanics ideation, narrative design, GDD writing, and concept prototyping.*
 
+- [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Paid Agensi agent skills for NPC social simulation and branching encounter design with inspectable decisions and bounded validation.
 - [Ludo.ai](https://ludo.ai) - Game ideation and market trend analysis platform.
 - [GDevelop](https://gdevelop.io) - Open-source game engine with integrated AI assistance features.
 - [Scenario](https://www.scenario.com) - Fine-tuned image generation tailored to specific game art styles.
