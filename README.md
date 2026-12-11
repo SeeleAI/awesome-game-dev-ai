@@ -1,3 +1,4 @@
+- [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Paid Agensi agent skills for NPC social simulation and branching encounter design with inspectable decisions and bounded validation.
 # Awesome Game Dev AI
 
 > A curated list of AI tools and resources for game development, organized by the full production pipeline — from concept to publishing.
