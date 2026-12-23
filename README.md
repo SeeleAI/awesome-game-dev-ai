@@ -58,6 +58,7 @@ This list covers AI tools across every major stage of game development: full-pip
 - [Rosebuds](https://www.rosebuds.ai) - AI game generation platform with multiplayer support.
 - [Plable](https://plable.ai) - Text-to-game generation tool.
 - [Combos.fun](https://combos.fun) - Browser-based AI game generation.
+- [WeFork](https://wefork.ai) - Conversational AI browser game studio for creating, playing, and remixing 2D/3D HTML5 games from natural-language prompts with creator lineage.
 - [GameGen-O](https://github.com/GameGen-O/GameGen-O) - Open-source interactive open-world game video generation model. `open-source`
 
 ---
