@@ -42,6 +42,7 @@ This list covers AI tools across every major stage of game development: full-pip
 
 *Frameworks and platforms for autonomous AI agents that drive end-to-end game development workflows.*
 
+- [AZIA by Lille](https://github.com/Townsvilledh/azia-by-lille) - Free open-source (AGPL-3.0) gaming segment of the Lille autonomous agent: direct the game you want and Lille carries it through study, design, 3D, rig, animation and engine stages with licence, proof-run and screenshot-grade gates; site at https://azia-by-lille.pages.dev. `open-source`
 - [SEELE Agent](https://seele.ai) - Full-pipeline game development agent workspace built on SEELE 01; supports concept-to-game workflows including planning, asset generation, 3D modeling, animation, and publishing.
 - [Inworld AI](https://www.inworld.ai) - AI NPC and character behavior platform for integrating dynamic characters into games.
 - [NVIDIA ACE](https://www.nvidia.com/en-us/geforce/news/nvidia-ace/) - AI character engine for autonomous NPC behaviors and real-time dialogue.
