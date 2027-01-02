@@ -158,6 +158,7 @@ This list covers AI tools across every major stage of game development: full-pip
 - [Pika](https://pika.art) - AI video generation with motion control.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - Video generation from text and images by Luma AI.
 - [Hailuo AI](https://hailuoai.com) - MiniMax's video generation platform.
+- [GenPlenty](https://genplenty.com/) - Animates still artwork into short promotional clips using subject and camera motion prompts.
 
 ---
 
